@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Process | Oasis Immigration</title>
+  <meta name="description" content="Discover the Oasis Immigration four-step process: free consultation, strategic planning, meticulous application preparation, and landing support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: '#111111', 'navy-light': '#1a1a1a', orange: '#CC0000', stone: '#F4F4F9',
+            'on-surface': '#1a1c1f', 'on-surface-variant': '#44474d',
+            'surface-container': '#ededf2', 'surface-variant': '#e2e2e7', 'outline-variant': '#c5c6cd',
+          },
+          fontFamily: { display: ['Space Grotesk', 'sans-serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+          fontSize: {
+            h2: ['3rem', { lineHeight: '1.2', letterSpacing: '-0.01em', fontWeight: '700' }],
+            h3: ['1.5rem', { lineHeight: '1.3', fontWeight: '600' }],
+            h4: ['1.25rem', { lineHeight: '1.4', fontWeight: '600' }],
+            'body-lg': ['1.125rem', { lineHeight: '1.6', fontWeight: '400' }],
+            'body-md': ['1rem', { lineHeight: '1.5', fontWeight: '400' }],
+            'label-caps': ['0.75rem', { lineHeight: '1', letterSpacing: '0.1em', fontWeight: '700' }],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone text-on-surface font-body antialiased">
+
+<!-- NAV -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/10" aria-label="Main navigation">
+  <div class="container-max flex items-center justify-between py-4">
+    <a href="index.html" class="text-2xl font-bold font-display tracking-tight text-white">Oasis <span class="text-orange">Immigration</span></a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="services.html" class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">Services</a>
+      <a href="process.html"  class="nav-link active text-white font-semibold font-display text-sm">Process</a>
+      <a href="about.html"    class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">About</a>
+      <a href="contact.html"  class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="btn-primary btn-sm hidden md:inline-flex">Book Consultation</a>
+      <button id="mobile-menu-toggle" type="button" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span id="toggle-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="mobile-menu md:hidden bg-navy border-t border-white/10">
+    <div class="container-max py-4 flex flex-col gap-1">
+      <a href="services.html" class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">Services</a>
+      <a href="process.html"  class="text-orange font-semibold py-3 px-2 border-b border-white/10">Process</a>
+      <a href="about.html"    class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">About</a>
+      <a href="contact.html"  class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">Contact</a>
+      <a href="contact.html" class="btn-primary mt-3 justify-center">Book Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero pt-32 pb-20 text-center">
+  <div class="container-max relative z-10">
+    <span class="section-label">How We Work</span>
+    <h1 class="font-display text-white mt-2 mb-4" style="font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; letter-spacing: -0.02em;">Our Process</h1>
+    <p class="text-white/70 text-body-lg max-w-xl mx-auto">A clear, structured approach designed to eliminate uncertainty and maximize your probability of success.</p>
+  </div>
+</div>
+
+<!-- PROCESS STEPS — detailed -->
+<main>
+  <section class="py-20 bg-stone" aria-labelledby="process-main-heading">
+    <div class="container-max">
+      <h2 id="process-main-heading" class="sr-only">Detailed Process Steps</h2>
+
+      <!-- Step 1 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24 fade-up">
+        <div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-16 h-16 bg-orange rounded-2xl flex items-center justify-center shadow-lg shadow-orange/30">
+              <span class="font-display text-white text-2xl font-bold">01</span>
+            </div>
+            <div>
+              <span class="text-orange text-label-caps uppercase font-display">First Step</span>
+              <h2 class="font-display text-h3 text-navy">Free Consultation</h2>
+            </div>
+          </div>
+          <p class="text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+            Every client relationship begins with a free 30-minute consultation. We use this time to understand your background, immigration goals, and timeline. We'll explain which pathways you qualify for, what the realistic timelines are, and what documentation you'll need — with no obligation.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Eligibility assessment across all applicable programs
+            </li>
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Honest evaluation of your chances and realistic timelines
+            </li>
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Questions answered — no sales pressure, ever
+            </li>
+          </ul>
+        </div>
+        <div class="glass-card rounded-2xl p-8 bg-white">
+          <h3 class="font-display font-semibold text-navy mb-4">What to Bring</h3>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3 p-3 bg-stone rounded-xl">
+              <span class="material-symbols-outlined text-orange" aria-hidden="true">badge</span>
+              <span class="text-body-md text-on-surface-variant">Valid passport / travel documents</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 bg-stone rounded-xl">
+              <span class="material-symbols-outlined text-orange" aria-hidden="true">school</span>
+              <span class="text-body-md text-on-surface-variant">Educational credentials and transcripts</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 bg-stone rounded-xl">
+              <span class="material-symbols-outlined text-orange" aria-hidden="true">work</span>
+              <span class="text-body-md text-on-surface-variant">Employment letters / work history</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 bg-stone rounded-xl">
+              <span class="material-symbols-outlined text-orange" aria-hidden="true">translate</span>
+              <span class="text-body-md text-on-surface-variant">Language test results (IELTS/CELPIP) if available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24 fade-up">
+        <div class="order-2 lg:order-1 glass-card rounded-2xl p-8">
+          <h3 class="font-display font-semibold text-navy mb-5">Your Custom Roadmap Includes</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between text-sm mb-1">
+                <span class="font-semibold text-navy">Target Program Identified</span>
+                <span class="text-orange font-bold">✓</span>
+              </div>
+              <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+                <div class="h-full bg-orange rounded-full" style="width:100%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1">
+                <span class="font-semibold text-navy">Document Checklist Prepared</span>
+                <span class="text-orange font-bold">✓</span>
+              </div>
+              <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+                <div class="h-full bg-orange rounded-full" style="width:100%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1">
+                <span class="font-semibold text-navy">Timeline Established</span>
+                <span class="text-orange font-bold">✓</span>
+              </div>
+              <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+                <div class="h-full bg-orange rounded-full" style="width:100%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1">
+                <span class="font-semibold text-navy">Flat-Fee Quoted</span>
+                <span class="text-orange font-bold">✓</span>
+              </div>
+              <div class="h-2 bg-surface-container rounded-full overflow-hidden">
+                <div class="h-full bg-orange rounded-full" style="width:100%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2">
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-16 h-16 bg-navy rounded-2xl flex items-center justify-center">
+              <span class="font-display text-white text-2xl font-bold">02</span>
+            </div>
+            <div>
+              <span class="text-orange text-label-caps uppercase font-display">Second Step</span>
+              <h2 class="font-display text-h3 text-navy">Strategic Planning</h2>
+            </div>
+          </div>
+          <p class="text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+            Once we've agreed to work together, Romika builds a custom strategy for your case. This is not a generic checklist — it's a tailored plan that accounts for your specific scores, employment situation, family composition, and any prior immigration history.
+          </p>
+          <p class="text-body-md text-on-surface-variant leading-relaxed">
+            You'll receive a clear flat-fee quote, a complete document checklist, and a projected timeline. No surprises. No hidden costs.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24 fade-up">
+        <div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-16 h-16 bg-orange rounded-2xl flex items-center justify-center shadow-lg shadow-orange/30">
+              <span class="font-display text-white text-2xl font-bold">03</span>
+            </div>
+            <div>
+              <span class="text-orange text-label-caps uppercase font-display">Third Step</span>
+              <h2 class="font-display text-h3 text-navy">Application Preparation</h2>
+            </div>
+          </div>
+          <p class="text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+            This is where the real work happens. We collect, review, and organize every document required for your application. Each form is completed with precision, supporting letters are drafted and reviewed, and the full package is checked twice before submission.
+          </p>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Document review and gap analysis
+            </li>
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Form preparation and legal review by RCIC
+            </li>
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Supporting letter drafting and review
+            </li>
+            <li class="flex items-start gap-3 text-body-md text-on-surface-variant">
+              <span class="material-symbols-outlined text-orange mt-0.5" aria-hidden="true">check_circle</span>
+              Electronic submission with confirmation
+            </li>
+          </ul>
+        </div>
+        <div class="glass-card rounded-2xl p-8">
+          <h3 class="font-display font-semibold text-navy mb-4">Our Quality Check</h3>
+          <div class="space-y-3 text-sm">
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100">
+              <span class="material-symbols-outlined text-green-600 text-base" aria-hidden="true">check_circle</span>
+              <span class="text-green-800 font-medium">All forms complete and signed</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100">
+              <span class="material-symbols-outlined text-green-600 text-base" aria-hidden="true">check_circle</span>
+              <span class="text-green-800 font-medium">Supporting documents certified</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100">
+              <span class="material-symbols-outlined text-green-600 text-base" aria-hidden="true">check_circle</span>
+              <span class="text-green-800 font-medium">Fees paid and receipts included</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100">
+              <span class="material-symbols-outlined text-green-600 text-base" aria-hidden="true">check_circle</span>
+              <span class="text-green-800 font-medium">RCIC sign-off before submission</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 rounded-xl bg-green-50 border border-green-100">
+              <span class="material-symbols-outlined text-green-600 text-base" aria-hidden="true">check_circle</span>
+              <span class="text-green-800 font-medium">Biometrics and medicals scheduled</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="glass-card rounded-2xl p-12 text-center fade-up bg-white">
+        <div class="w-20 h-20 bg-orange rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-orange/30">
+          <span class="material-symbols-outlined text-white text-3xl" aria-hidden="true">celebration</span>
+        </div>
+        <span class="text-orange text-label-caps uppercase font-display">Final Step</span>
+        <h2 class="font-display text-h3 text-navy mt-2 mb-4">Approved &amp; Landing in Canada</h2>
+        <p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-6">
+          After submission, we monitor your application status and respond swiftly to any IRCC requests or additional document requirements. When approval comes — and it will — we help you understand your landing requirements and next steps as a new Canadian permanent resident or visa holder.
+        </p>
+        <div class="flex flex-wrap justify-center gap-6 text-sm">
+          <div class="flex items-center gap-2 text-on-surface-variant">
+            <span class="material-symbols-outlined text-orange" aria-hidden="true">notifications</span>
+            Status monitoring
+          </div>
+          <div class="flex items-center gap-2 text-on-surface-variant">
+            <span class="material-symbols-outlined text-orange" aria-hidden="true">support_agent</span>
+            Rapid response to IRCC queries
+          </div>
+          <div class="flex items-center gap-2 text-on-surface-variant">
+            <span class="material-symbols-outlined text-orange" aria-hidden="true">flight_land</span>
+            Landing guidance and COPR support
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ related to process -->
+  <section class="py-20 bg-white" aria-labelledby="process-faq-heading">
+    <div class="container-max max-w-3xl">
+      <div class="text-center mb-14">
+        <span class="section-label fade-up">Process FAQ</span>
+        <h2 id="process-faq-heading" class="font-display text-h2 text-navy fade-up delay-1 mt-2">Questions About Our Process</h2>
+      </div>
+      <div class="space-y-4">
+        <div class="faq-item glass-card rounded-xl overflow-hidden fade-up">
+          <button type="button" class="faq-question w-full flex items-center justify-between p-6 text-left font-display font-semibold text-navy text-h4" aria-expanded="false">
+            How do I get started?
+            <span class="faq-icon material-symbols-outlined text-orange flex-shrink-0 ml-4" aria-hidden="true">add</span>
+          </button>
+          <div class="faq-answer px-6 pb-6">
+            <p class="text-body-md text-on-surface-variant">Simply book a free consultation via our Contact page, by phone, or by email at info@oasisimmigration.ca. We respond within 24 hours to confirm your appointment.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card rounded-xl overflow-hidden fade-up delay-1">
+          <button type="button" class="faq-question w-full flex items-center justify-between p-6 text-left font-display font-semibold text-navy text-h4" aria-expanded="false">
+            How long does the entire process take?
+            <span class="faq-icon material-symbols-outlined text-orange flex-shrink-0 ml-4" aria-hidden="true">add</span>
+          </button>
+          <div class="faq-answer px-6 pb-6">
+            <p class="text-body-md text-on-surface-variant">It depends on the program. Express Entry PR typically takes 6 months after ITA. Study permits average 8–12 weeks. Visitor visas 2–8 weeks. We'll give you a realistic estimate specific to your case during consultation.</p>
+          </div>
+        </div>
+        <div class="faq-item glass-card rounded-xl overflow-hidden fade-up delay-2">
+          <button type="button" class="faq-question w-full flex items-center justify-between p-6 text-left font-display font-semibold text-navy text-h4" aria-expanded="false">
+            Can I track my application status?
+            <span class="faq-icon material-symbols-outlined text-orange flex-shrink-0 ml-4" aria-hidden="true">add</span>
+          </button>
+          <div class="faq-answer px-6 pb-6">
+            <p class="text-body-md text-on-surface-variant">Yes. Once submitted, IRCC provides an application number and online tracking. We monitor your file and proactively update you on any status changes or action items required.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- CTA -->
+<section class="py-20 bg-navy text-center">
+  <div class="container-max">
+    <h2 class="font-display text-h2 text-white mb-4 fade-up">Ready to Start the Process?</h2>
+    <p class="text-white/70 text-body-lg mb-8 fade-up delay-1 max-w-md mx-auto">Your first consultation is free. Let's map your path to Canada today.</p>
+    <a href="contact.html" class="btn-primary fade-up delay-2">Book Free Consultation <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-navy-light border-t border-white/5 pt-12 pb-8">
+  <div class="container-max">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-8 mb-8">
+      <div>
+        <a href="index.html" class="text-xl font-bold font-display text-white mb-2 block">Oasis <span class="text-orange">Immigration</span></a>
+        <p class="text-white/50 text-sm">RCIC-regulated. Brampton, ON, Canada.</p>
+        <a href="mailto:info@oasisimmigration.ca" class="text-white/50 hover:text-white text-sm mt-1 block transition-colors">info@oasisimmigration.ca</a>
+      </div>
+      <div class="flex flex-wrap gap-8">
+        <div>
+          <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Navigate</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Legal</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+            <li><a href="#" class="footer-link">CICC Verify</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-sm">© 2024 Oasis Immigration. RCIC Regulated by CICC.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="md:hidden h-16" aria-hidden="true"></div>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/90 backdrop-blur-lg border-t border-surface-variant flex justify-around items-center py-3 px-6" aria-label="Mobile navigation">
+  <a href="index.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">home</span><span class="text-[10px] font-bold uppercase tracking-widest">Home</span></a>
+  <a href="services.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">description</span><span class="text-[10px] font-bold uppercase tracking-widest">Services</span></a>
+  <a href="about.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span><span class="text-[10px] font-bold uppercase tracking-widest">About</span></a>
+  <a href="contact.html" class="flex flex-col items-center gap-1 text-orange" aria-current="page"><span class="material-symbols-outlined text-xl" aria-hidden="true">call</span><span class="text-[10px] font-bold uppercase tracking-widest">Contact</span></a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Oasis Immigration</title>
+  <meta name="description" content="Meet Romika Bansal, RCIC — licensed paralegal and regulated Canadian immigration consultant with 15+ years of experience and a 98% approval rate.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: '#111111', 'navy-light': '#1a1a1a', orange: '#CC0000', stone: '#F4F4F9',
+            'on-surface': '#1a1c1f', 'on-surface-variant': '#44474d',
+            'surface-container': '#ededf2', 'surface-variant': '#e2e2e7', 'outline-variant': '#c5c6cd',
+          },
+          fontFamily: { display: ['Space Grotesk', 'sans-serif'], body: ['Plus Jakarta Sans', 'sans-serif'] },
+          fontSize: {
+            h2: ['3rem', { lineHeight: '1.2', letterSpacing: '-0.01em', fontWeight: '700' }],
+            h3: ['1.5rem', { lineHeight: '1.3', fontWeight: '600' }],
+            h4: ['1.25rem', { lineHeight: '1.4', fontWeight: '600' }],
+            'body-lg': ['1.125rem', { lineHeight: '1.6', fontWeight: '400' }],
+            'body-md': ['1rem', { lineHeight: '1.5', fontWeight: '400' }],
+            'label-caps': ['0.75rem', { lineHeight: '1', letterSpacing: '0.1em', fontWeight: '700' }],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-stone text-on-surface font-body antialiased">
+
+<!-- NAV -->
+<nav id="main-nav" class="fixed top-0 inset-x-0 z-50 bg-navy/95 backdrop-blur-md border-b border-white/10" aria-label="Main navigation">
+  <div class="container-max flex items-center justify-between py-4">
+    <a href="index.html" class="text-2xl font-bold font-display tracking-tight text-white">Oasis <span class="text-orange">Immigration</span></a>
+    <div class="hidden md:flex items-center gap-8">
+      <a href="services.html" class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">Services</a>
+      <a href="process.html"  class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">Process</a>
+      <a href="about.html"    class="nav-link active text-white font-semibold font-display text-sm">About</a>
+      <a href="contact.html"  class="nav-link text-white/80 hover:text-white font-semibold font-display text-sm">Contact</a>
+    </div>
+    <div class="flex items-center gap-3">
+      <a href="contact.html" class="btn-primary btn-sm hidden md:inline-flex">Book Consultation</a>
+      <button id="mobile-menu-toggle" type="button" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span id="toggle-icon" class="material-symbols-outlined" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="mobile-menu md:hidden bg-navy border-t border-white/10">
+    <div class="container-max py-4 flex flex-col gap-1">
+      <a href="services.html" class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">Services</a>
+      <a href="process.html"  class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">Process</a>
+      <a href="about.html"    class="text-orange font-semibold py-3 px-2 border-b border-white/10">About</a>
+      <a href="contact.html"  class="nav-link text-white/90 font-semibold py-3 px-2 border-b border-white/10">Contact</a>
+      <a href="contact.html" class="btn-primary mt-3 justify-center">Book Free Consultation</a>
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero pt-32 pb-20 text-center">
+  <div class="container-max relative z-10">
+    <span class="section-label">Who We Are</span>
+    <h1 class="font-display text-white mt-2 mb-4" style="font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 700; letter-spacing: -0.02em;">About Oasis Immigration</h1>
+    <p class="text-white/70 text-body-lg max-w-xl mx-auto">A boutique consultancy built on trust, expertise, and an unwavering commitment to our clients' futures.</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- About section -->
+  <section class="py-20 bg-white" aria-labelledby="about-heading">
+    <div class="container-max">
+      <div class="max-w-3xl mx-auto text-center mb-16">
+        <span class="section-label fade-up">Our Story</span>
+        <hr class="line-reveal mx-auto mb-6 border-none h-px bg-orange w-16">
+        <h2 id="about-heading" class="font-display text-h2 text-navy fade-up delay-1 mb-6">Built on Genuine Partnership</h2>
+        <p class="text-body-lg text-on-surface-variant fade-up delay-2 mb-4 leading-relaxed">
+          As accredited members of the College of Immigration and Citizenship Consultants (CICC), we ensure that every client receives the highest standards of professional service. We are genuine partners of those aspiring to travel abroad and those hoping to settle in a new country.
+        </p>
+        <p class="text-body-lg text-on-surface-variant fade-up delay-3 leading-relaxed">
+          The services we provide are geared towards not being one-time solutions, but comprehensive support that will help our clients in a variety of situations. We are constantly staying updated on changing regulations so the assistance and guidance we provide will ensure that your process goes as smoothly as possible.
+        </p>
+      </div>
+
+      <!-- Values -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+        <div class="text-center fade-up delay-0">
+          <div class="w-14 h-14 bg-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <span class="material-symbols-outlined text-orange text-2xl" aria-hidden="true">handshake</span>
+          </div>
+          <h3 class="font-display text-h4 text-navy mb-2">Integrity</h3>
+          <p class="text-body-md text-on-surface-variant">We give honest assessments, even when that's not what clients want to hear. Our reputation depends on it.</p>
+        </div>
+        <div class="text-center fade-up delay-1">
+          <div class="w-14 h-14 bg-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <span class="material-symbols-outlined text-orange text-2xl" aria-hidden="true">precision_manufacturing</span>
+          </div>
+          <h3 class="font-display text-h4 text-navy mb-2">Precision</h3>
+          <p class="text-body-md text-on-surface-variant">Immigration errors are costly. We check everything twice — because a mistake on a form can cost years, not just time.</p>
+        </div>
+        <div class="text-center fade-up delay-2">
+          <div class="w-14 h-14 bg-orange/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <span class="material-symbols-outlined text-orange text-2xl" aria-hidden="true">favorite</span>
+          </div>
+          <h3 class="font-display text-h4 text-navy mb-2">Care</h3>
+          <p class="text-body-md text-on-surface-variant">Behind every application is a family, a dream, a life in progress. We never forget that — and we treat every case accordingly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Romika profile -->
+  <section class="py-20 bg-stone" aria-labelledby="romika-heading">
+    <div class="container-max">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Photo -->
+        <div class="relative fade-up">
+          <div class="absolute inset-0 bg-orange rounded-2xl translate-x-4 translate-y-4" aria-hidden="true"></div>
+          <img
+            src="https://lh3.googleusercontent.com/aida/ADBb0uhN9NiKRPS-L63y6zdLBGw_tBOOsmS09oJ0EvLPHjKZVWXP0XltiovvTRbUlZk6VnO01S1D-YH-DARrD5apQ1kvR3SAdiu9ff1_6Bhg6teRoueRfgBOqTERZD0IGM6mEZMkuO89X2bv0c2I1yvT0cQlY5FcmGL4oTsiXyHTAyVNzssAymlMcfKZA5nfjI_0JvLJDBOyOmOV7EPXegHUG7v6dFiH8LX-V5DjPJZ-7RXA_AVFLFsdRYtIaE90PIobdn9F-XCZifV1uA"
+            alt="Romika Bansal, RCIC — Oasis Immigration Principal Consultant"
+            class="img-entrance relative z-10 w-full rounded-2xl shadow-2xl object-cover object-top"
+            style="height: 600px;"
+            loading="lazy"
+          >
+          <!-- Overlay badge -->
+          <div class="absolute bottom-6 left-6 z-20 glass-card rounded-xl px-5 py-4 shadow-xl">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="material-symbols-outlined text-orange text-2xl" aria-hidden="true">verified</span>
+              <div>
+                <p class="font-display font-bold text-navy text-sm">CICC Member</p>
+                <p class="text-on-surface-variant text-xs">Reg. # XXXXXXX</p>
+              </div>
+            </div>
+            <div class="flex gap-3">
+              <div class="text-center">
+                <p class="font-display font-bold text-navy text-lg">15+</p>
+                <p class="text-on-surface-variant text-xs">Years</p>
+              </div>
+              <div class="w-px bg-surface-variant"></div>
+              <div class="text-center">
+                <p class="font-display font-bold text-navy text-lg">98%</p>
+                <p class="text-on-surface-variant text-xs">Success</p>
+              </div>
+              <div class="w-px bg-surface-variant"></div>
+              <div class="text-center">
+                <p class="font-display font-bold text-navy text-lg">5K+</p>
+                <p class="text-on-surface-variant text-xs">Cases</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bio -->
+        <div class="fade-up delay-1">
+          <span class="section-label">Principal Consultant</span>
+          <hr class="line-reveal mb-6 border-none h-px bg-orange w-12">
+          <h2 id="romika-heading" class="font-display text-h2 text-navy mb-2">Romika Bansal</h2>
+          <p class="text-on-surface-variant text-body-lg mb-6 border-b border-surface-variant pb-6 font-medium">
+            Paralegal &amp; RCIC Regulated Canadian Immigration Consultant
+          </p>
+          <div class="space-y-4 text-body-md text-on-surface-variant leading-relaxed">
+            <p>
+              Romika Bansal is the heart of the client experience at Oasis Immigration. As a licensed paralegal and RCIC-regulated immigration consultant with over 15 years of hands-on consulting practice, Romika combines deep technical knowledge with genuine warmth that puts clients at ease from their very first conversation.
+            </p>
+            <p>
+              She excels at guiding clients through complex application processes, explaining their options clearly and honestly, and ensuring nothing falls through the cracks. Clients consistently commend Romika for her attentiveness, her availability, and her ability to turn an overwhelming process into a manageable one.
+            </p>
+            <p>
+              Her dedication to each client's journey is unwavering — because for Romika, this work is personal. She understands what it means to navigate a new country, and she brings that empathy to every case she handles.
+            </p>
+          </div>
+
+          <!-- Credentials -->
+          <div class="flex flex-wrap gap-2 mt-8 mb-8">
+            <span class="px-4 py-2 bg-white text-navy text-sm rounded-full border border-surface-variant font-semibold">Licensed Paralegal</span>
+            <span class="px-4 py-2 bg-white text-navy text-sm rounded-full border border-surface-variant font-semibold">RCIC Consultant</span>
+            <span class="px-4 py-2 bg-white text-navy text-sm rounded-full border border-surface-variant font-semibold">CICC Member</span>
+            <span class="px-4 py-2 bg-white text-navy text-sm rounded-full border border-surface-variant font-semibold">Client Relations</span>
+            <span class="px-4 py-2 bg-white text-navy text-sm rounded-full border border-surface-variant font-semibold">Application Strategy</span>
+          </div>
+
+          <a href="contact.html" class="btn-primary">
+            Book a Consultation
+            <span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CICC / Regulatory -->
+  <section class="py-20 bg-white" aria-labelledby="regulation-heading">
+    <div class="container-max max-w-3xl text-center">
+      <span class="section-label fade-up">Regulated &amp; Accountable</span>
+      <hr class="line-reveal mx-auto mb-6 border-none h-px bg-orange w-16">
+      <h2 id="regulation-heading" class="font-display text-h2 text-navy fade-up delay-1 mb-6">Why Regulation Matters</h2>
+      <p class="text-body-lg text-on-surface-variant fade-up delay-2 mb-8 leading-relaxed">
+        Oasis Immigration is fully regulated by the College of Immigration and Citizenship Consultants (CICC). This means we are legally authorized to provide immigration advice and representation, we carry professional liability insurance, and we are bound by a strict Code of Professional Ethics.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 fade-up delay-3">
+        <div class="glass-card rounded-2xl p-6">
+          <span class="material-symbols-outlined text-orange text-3xl mb-3 block" aria-hidden="true">gavel</span>
+          <h3 class="font-display font-semibold text-navy mb-2 text-h4">Legally Authorized</h3>
+          <p class="text-body-md text-on-surface-variant text-sm">Only RCICs and lawyers can charge fees for immigration advice. Unlicensed consultants put your application and status at risk.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <span class="material-symbols-outlined text-orange text-3xl mb-3 block" aria-hidden="true">security</span>
+          <h3 class="font-display font-semibold text-navy mb-2 text-h4">Insured</h3>
+          <p class="text-body-md text-on-surface-variant text-sm">We carry professional liability insurance. You have protection and recourse — a guarantee no unlicensed consultant can offer.</p>
+        </div>
+        <div class="glass-card rounded-2xl p-6">
+          <span class="material-symbols-outlined text-orange text-3xl mb-3 block" aria-hidden="true">balance</span>
+          <h3 class="font-display font-semibold text-navy mb-2 text-h4">Code of Ethics</h3>
+          <p class="text-body-md text-on-surface-variant text-sm">CICC members are held to strict professional standards. We can be reported, investigated, and sanctioned — which means you can trust us.</p>
+        </div>
+      </div>
+
+      <p class="text-sm text-on-surface-variant mt-8 fade-up delay-4">
+        Verify our status at <a href="https://college-ic.ca" target="_blank" rel="noopener noreferrer" class="text-orange font-semibold hover:underline">college-ic.ca</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<!-- CTA -->
+<section class="py-20 bg-navy text-center">
+  <div class="container-max">
+    <h2 class="font-display text-h2 text-white mb-4 fade-up">Work With Romika Directly</h2>
+    <p class="text-white/70 text-body-lg mb-8 fade-up delay-1 max-w-md mx-auto">Your case deserves personal attention from a regulated expert. Book your free consultation now.</p>
+    <a href="contact.html" class="btn-primary fade-up delay-2">Book Free Consultation <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-navy-light border-t border-white/5 pt-12 pb-8">
+  <div class="container-max">
+    <div class="flex flex-col md:flex-row justify-between items-start gap-8 mb-8">
+      <div>
+        <a href="index.html" class="text-xl font-bold font-display text-white mb-2 block">Oasis <span class="text-orange">Immigration</span></a>
+        <p class="text-white/50 text-sm">RCIC-regulated. Brampton, ON, Canada.</p>
+        <a href="mailto:info@oasisimmigration.ca" class="text-white/50 hover:text-white text-sm mt-1 block transition-colors">info@oasisimmigration.ca</a>
+      </div>
+      <div class="flex flex-wrap gap-8">
+        <div>
+          <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Navigate</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="services.html" class="footer-link">Services</a></li>
+            <li><a href="process.html" class="footer-link">Our Process</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-white font-semibold mb-3 text-sm uppercase tracking-wider">Legal</h3>
+          <ul class="space-y-2">
+            <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            <li><a href="#" class="footer-link">Terms of Service</a></li>
+            <li><a href="#" class="footer-link">CICC Verify</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="border-t border-white/10 pt-6">
+      <p class="text-white/40 text-sm">© 2024 Oasis Immigration. RCIC Regulated by CICC.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="md:hidden h-16" aria-hidden="true"></div>
+<nav class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/90 backdrop-blur-lg border-t border-surface-variant flex justify-around items-center py-3 px-6" aria-label="Mobile navigation">
+  <a href="index.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">home</span><span class="text-[10px] font-bold uppercase tracking-widest">Home</span></a>
+  <a href="services.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">description</span><span class="text-[10px] font-bold uppercase tracking-widest">Services</span></a>
+  <a href="about.html" class="flex flex-col items-center gap-1 text-orange" aria-current="page"><span class="material-symbols-outlined text-xl" aria-hidden="true">person</span><span class="text-[10px] font-bold uppercase tracking-widest">About</span></a>
+  <a href="contact.html" class="flex flex-col items-center gap-1 text-on-surface-variant hover:text-orange transition-colors"><span class="material-symbols-outlined text-xl" aria-hidden="true">call</span><span class="text-[10px] font-bold uppercase tracking-widest">Contact</span></a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
